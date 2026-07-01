@@ -1,0 +1,5 @@
+langchain==0.3.*
+langchain-chroma
+langchain-ollama
+tavily-python
+python-dotenv
